@@ -1,0 +1,47 @@
+
+using BookStore.Data;
+using BookStore.Model;
+using BookStore.Repository;
+using BookStore.UnitOfWork;
+using Microsoft.EntityFrameworkCore;
+
+namespace BookStore
+{
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            var builder = WebApplication.CreateBuilder(args);
+
+            // Add services to the container.
+
+            builder.Services.AddControllers();
+            builder.Services.AddDbContext<BookStoreContext>(
+                options=>options.UseSqlServer(builder.Configuration.GetConnectionString("cs"))
+                .UseQueryTrackingBehavior(QueryTrackingBehavior.NoTracking)
+                );
+            builder.Services.AddScoped<IReposiotry<Book>, Repositor<Book>>();
+            builder.Services.AddScoped<UnitOFWork, UnitOFWork>();
+
+            // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+            builder.Services.AddEndpointsApiExplorer();
+            builder.Services.AddSwaggerGen();
+
+            var app = builder.Build();
+
+            // Configure the HTTP request pipeline.
+            if (app.Environment.IsDevelopment())
+            {
+                app.UseSwagger();
+                app.UseSwaggerUI();
+            }
+
+            app.UseAuthorization();
+
+
+            app.MapControllers();
+
+            app.Run();
+        }
+    }
+}

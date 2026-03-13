@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\bookstore\\BookStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60831D87-4731-4BA6-9048-80306889BA5D}|BookStore\\BookStore.API.csproj|c:\\bookstore\\bookstore\\bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60831D87-4731-4BA6-9048-80306889BA5D}|BookStore\\BookStore.API.csproj|solutionrelative:bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60831D87-4731-4BA6-9048-80306889BA5D}|BookStore\\BookStore.API.csproj|c:\\bookstore\\bookstore\\bookstore\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{60831D87-4731-4BA6-9048-80306889BA5D}|BookStore\\BookStore.API.csproj|solutionrelative:bookstore\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60831D87-4731-4BA6-9048-80306889BA5D}|BookStore\\BookStore.API.csproj|c:\\bookstore\\bookstore\\bookstore\\bookstore.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{60831D87-4731-4BA6-9048-80306889BA5D}|BookStore\\BookStore.API.csproj|solutionrelative:bookstore\\bookstore.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Christen\\Desktop\\Steps\\Project\\BookStore\\BookStore.UnitOfWork\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9B6CC5-5415-450A-9B71-D96BD67A3900}|BookStore.Repository\\BookStore.Repository.csproj|c:\\bookstore\\bookstore\\bookstore.repository\\repositor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9B6CC5-5415-450A-9B71-D96BD67A3900}|BookStore.Repository\\BookStore.Repository.csproj|solutionrelative:bookstore.repository\\repositor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C9B6CC5-5415-450A-9B71-D96BD67A3900}|BookStore.Repository\\BookStore.Repository.csproj|c:\\bookstore\\bookstore\\bookstore.repository\\ireposiotry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9B6CC5-5415-450A-9B71-D96BD67A3900}|BookStore.Repository\\BookStore.Repository.csproj|solutionrelative:bookstore.repository\\ireposiotry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60831D87-4731-4BA6-9048-80306889BA5D}|BookStore\\BookStore.API.csproj|c:\\bookstore\\bookstore\\bookstore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60831D87-4731-4BA6-9048-80306889BA5D}|BookStore\\BookStore.API.csproj|solutionrelative:bookstore\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\bookstore\\BookStore\\BookStore\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "BookStore\\appsettings.Development.json",
+              "ToolTip": "C:\\bookstore\\BookStore\\BookStore\\appsettings.Development.json",
+              "RelativeToolTip": "BookStore\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-11T05:37:24.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Christen\\Desktop\\Steps\\Project\\BookStore\\BookStore.UnitOfWork\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\Christen\\Desktop\\Steps\\Project\\BookStore\\BookStore.UnitOfWork\\Class1.cs",
+              "ToolTip": "C:\\Users\\Christen\\Desktop\\Steps\\Project\\BookStore\\BookStore.UnitOfWork\\Class1.cs",
+              "RelativeToolTip": "..\\..\\Users\\Christen\\Desktop\\Steps\\Project\\BookStore\\BookStore.UnitOfWork\\Class1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:08:25.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\bookstore\\BookStore\\BookStore\\Program.cs",
+              "RelativeDocumentMoniker": "BookStore\\Program.cs",
+              "ToolTip": "C:\\bookstore\\BookStore\\BookStore\\Program.cs",
+              "RelativeToolTip": "BookStore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:08:25.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookStore.API.csproj",
+              "DocumentMoniker": "C:\\bookstore\\BookStore\\BookStore\\BookStore.API.csproj",
+              "RelativeDocumentMoniker": "BookStore\\BookStore.API.csproj",
+              "ToolTip": "C:\\bookstore\\BookStore\\BookStore\\BookStore.API.csproj",
+              "RelativeToolTip": "BookStore\\BookStore.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-11T05:08:25.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Repositor.cs",
+              "DocumentMoniker": "C:\\bookstore\\BookStore\\BookStore.Repository\\Repositor.cs",
+              "RelativeDocumentMoniker": "BookStore.Repository\\Repositor.cs",
+              "ToolTip": "C:\\bookstore\\BookStore\\BookStore.Repository\\Repositor.cs",
+              "RelativeToolTip": "BookStore.Repository\\Repositor.cs",
+              "ViewState": "AQIAADoAAAAAAAAAAAAAAD0AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:08:25.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IReposiotry.cs",
+              "DocumentMoniker": "C:\\bookstore\\BookStore\\BookStore.Repository\\IReposiotry.cs",
+              "RelativeDocumentMoniker": "BookStore.Repository\\IReposiotry.cs",
+              "ToolTip": "C:\\bookstore\\BookStore\\BookStore.Repository\\IReposiotry.cs",
+              "RelativeToolTip": "BookStore.Repository\\IReposiotry.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAQwBcAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:08:25.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\bookstore\\BookStore\\BookStore\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "BookStore\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\bookstore\\BookStore\\BookStore\\Controllers\\BookController.cs",
+              "RelativeToolTip": "BookStore\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:08:25.605Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

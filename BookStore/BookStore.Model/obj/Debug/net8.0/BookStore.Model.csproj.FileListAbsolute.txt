@@ -1,0 +1,11 @@
+C:\Users\Christen\Desktop\Steps\Project\BookStore\BookStore.Model\bin\Debug\net8.0\BookStore.Model.deps.json
+C:\Users\Christen\Desktop\Steps\Project\BookStore\BookStore.Model\bin\Debug\net8.0\BookStore.Model.dll
+C:\Users\Christen\Desktop\Steps\Project\BookStore\BookStore.Model\bin\Debug\net8.0\BookStore.Model.pdb
+C:\Users\Christen\Desktop\Steps\Project\BookStore\BookStore.Model\obj\Debug\net8.0\BookStore.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Christen\Desktop\Steps\Project\BookStore\BookStore.Model\obj\Debug\net8.0\BookStore.Model.AssemblyInfoInputs.cache
+C:\Users\Christen\Desktop\Steps\Project\BookStore\BookStore.Model\obj\Debug\net8.0\BookStore.Model.AssemblyInfo.cs
+C:\Users\Christen\Desktop\Steps\Project\BookStore\BookStore.Model\obj\Debug\net8.0\BookStore.Model.csproj.CoreCompileInputs.cache
+C:\Users\Christen\Desktop\Steps\Project\BookStore\BookStore.Model\obj\Debug\net8.0\BookStore.Model.dll
+C:\Users\Christen\Desktop\Steps\Project\BookStore\BookStore.Model\obj\Debug\net8.0\refint\BookStore.Model.dll
+C:\Users\Christen\Desktop\Steps\Project\BookStore\BookStore.Model\obj\Debug\net8.0\BookStore.Model.pdb
+C:\Users\Christen\Desktop\Steps\Project\BookStore\BookStore.Model\obj\Debug\net8.0\ref\BookStore.Model.dll

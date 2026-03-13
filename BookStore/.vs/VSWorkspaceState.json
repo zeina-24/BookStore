@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\BookStore",
+    "\\BookStore.DTO",
+    "\\BookStore.Model",
+    "\\BookStore.Repository",
+    "\\BookStore.Repository\\obj",
+    "\\BookStore.Services",
+    "\\BookStore.UnitOfWork",
+    "\\BookStore\\obj\\Release"
+  ],
+  "SelectedNode": "\\BookStore.sln",
+  "PreviewInSolutionExplorer": false
+}
